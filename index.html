@@ -150,24 +150,47 @@
         .brand-footer {
             display: flex;
             align-items: center;
-            justify-content: center;
-            gap: 10px;
+            justify-content: space-between;
+            gap: 12px;
             padding: 12px 16px 16px;
             background: #fafafa;
             border-top: 1px solid #f0f2f5;
         }
-        .brand-footer img {
+        .brand-info {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .brand-info img {
             width: 38px;
             height: 38px;
             border-radius: 10px;
             object-fit: cover;
             box-shadow: 0 2px 6px rgba(0,0,0,0.12);
         }
-        .brand-footer span {
+        .brand-info span {
             font-size: 0.85rem;
-            font-weight: 600;
+            font-weight: 700;
             color: #2b3e68;
             letter-spacing: 0.2px;
+        }
+        .btn-tiktok {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #000000;
+            color: #ffffff;
+            text-decoration: none;
+            font-size: 0.78rem;
+            font-weight: 600;
+            padding: 8px 12px;
+            border-radius: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+            transition: transform 0.15s ease, opacity 0.15s ease;
+        }
+        .btn-tiktok:active {
+            transform: scale(0.96);
+            opacity: 0.85;
         }
     </style>
 </head>
@@ -198,8 +221,13 @@
     </div>
 
     <div class="brand-footer">
-        <img src="logo.jpeg" alt="Logo ProntoStampa 3D">
-        <span>ProntoStampa 3D</span>
+        <div class="brand-info">
+            <img src="logo.jpeg" alt="Logo ProntoStampa 3D">
+            <span>ProntoStampa 3D</span>
+        </div>
+        <a class="btn-tiktok" href="https://www.tiktok.com/@mario.cre22?is_from_webapp=1&sender_device=pc" target="_blank" rel="noopener noreferrer">
+            <span>🎵</span> TikTok @mario.cre22
+        </a>
     </div>
 </div>
 
