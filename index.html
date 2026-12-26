@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Calendario 2026 - ProntoStampa 3D</title>
+    <title>Calendario 2027 - ProntoStampa 3D</title>
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
@@ -198,7 +198,7 @@
 
 <div class="card">
     <div class="foto-container">
-        <img id="foto-mese" class="foto-principale" src="" alt="Calendario 2026">
+        <img id="foto-mese" class="foto-principale" src="" alt="Calendario 2027">
         <button class="btn-musica" id="btnMusica" onclick="toggleMusica()" title="Play/Pausa musica">🔇</button>
         <audio id="audioBg" src="musica.mp3" loop></audio>
     </div>
@@ -206,7 +206,7 @@
     <div class="nav-bar">
         <button class="nav-btn" onclick="cambiaMese(-1)">&#8249;</button>
         <div class="titolo-mese">
-            <h1 id="nome-mese">Mese 2026</h1>
+            <h1 id="nome-mese">Mese 2027</h1>
             <span id="sottotitolo-oggi"></span>
         </div>
         <button class="nav-btn" onclick="cambiaMese(1)">&#8250;</button>
@@ -232,7 +232,7 @@
 </div>
 
 <script>
-    const ANNO_CALENDARIO = 2026;
+    const ANNO_CALENDARIO = 2027;
     const oggi = new Date();
     const meseReale = oggi.getMonth(); // 0 = Gen, 11 = Dic
     const giornoReale = oggi.getDate();
@@ -245,12 +245,12 @@
         "Luglio", "Agosto", "Settembre", "Ottobre", "Novembre", "Dicembre"
     ];
 
-    // Festività nazionali italiane 2026 (mese 0-11: giorno)
+    // Festività nazionali italiane 2027 (mese 0-11: giorno)
     const festivita = {
         "0-1": "Capodanno",
         "0-6": "Epifania",
-        "3-5": "Pasqua",
-        "3-6": "Pasquetta",
+        "2-28": "Pasqua",
+        "2-29": "Pasquetta",
         "3-25": "Liberazione",
         "4-1": "Festa dei Lavoratori",
         "5-2": "Festa della Repubblica",
